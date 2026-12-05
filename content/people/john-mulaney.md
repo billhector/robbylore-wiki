@@ -10,6 +10,7 @@ source:
   - "[[raw/transcripts/2026-06-20 Robby Hoffman It's a New Dawn Mike Birbiglia's Working It Out]]"
   - "[[raw/transcripts/2026-09-24 We Got Company Robby Hoffman]]"
   - "[[raw/transcripts/2026-10-11 Robby Hoffman Is a Lot In the Best Way You Made It Weird]]"
+  - "[[raw/transcripts/2026-12-05 LIVE Special Guest Robby Hoffman Morning Becomes Eclectic]]"
 compiled: 2026-09-24
 tags:
   - person
@@ -28,6 +29,7 @@ Comedian, writer, director. Directed [[people/robby-hoffman|Robby Hoffman]]'s Ne
 - Directed [[projects/wake-up|Wake Up]] — per Robby, "begged" to direct once Netflix got interested.
 - Called Robby's [[career/wga-strike-speech|2023 WGA speech]] *"one of the greatest show-business debuts in history."*
 - Industry advocate routing opportunities her way; signed *Baby J* in Robby's house (FT 2026).
+- **Executive-producing her second Netflix special, not directing it** ([[projects/morning-becomes-eclectic|KCRW]], Nov 2026). Robby: *"He's like, you got this… he's going to EP… but we're grown. We're doing it big boy special all on my own."*
 
 ## In Robby's world
 
@@ -42,6 +44,8 @@ Comedian, writer, director. Directed [[people/robby-hoffman|Robby Hoffman]]'s Ne
 - Her characterization of him stays warm throughout: *"he's just beyond a doll. This is somebody who found me out of nowhere… he decided to throw his weight, by the grace of God, behind me."* Her reply to the offer: *"I'm ready when you are. You tell me the day, I'll be ready. I will not let you down."*
 
 - **"He can throw it down at dinner."** ([[projects/you-made-it-weird|You Made It Weird]], Sep 2026) — the thing that surprised her about him. Because he wears a suit and she revered him, she didn't expect *"he can really talk and you can shoot the shit with him… he knows how to let loose."* Still *"the classiest man I've ever met."* She's still nervous around him and expects to be for *"another like two or three years."* She puts it down to a permanent reverence for the people who backed her early: *"why did he throw his weight behind?"*
+
+- **Gave up his fee for the opening song.** Wake Up couldn't afford The Cranberries' *"Dreams,"* so it used a cover. To help pay the singer, *"Mulaney was like, you don't even have to pay me, just give it to Shana."* (KCRW, Nov 2026.) See [[projects/wake-up]].
 
 ## In Robby's house
 
@@ -59,3 +63,4 @@ Comedian, writer, director. Directed [[people/robby-hoffman|Robby Hoffman]]'s Ne
 - [Robby Hoffman | It's a New Dawn | Mike Birbiglia's Working It Out](https://www.youtube.com/watch?v=10Py8x3L2sI) — Mike Birbiglia, 2026-06-02; Mulaney as "the classiest man I know" / the odd-couple dynamic; reconfirms he discovered Robby at the WGA meeting.
 - [We Got Company | Robby Hoffman](https://www.youtube.com/watch?v=rL_ZC_0ou8M) — Sebastian Maniscalco, 2026-09-24; Robby's **direct correction of the power dynamic** — *"John Mulaney begged me to direct the special"* — and the Johnny Cash / Nine Inch Nails analogy for who gets the credit. See [[projects/we-got-company]].
 - [Robby Hoffman Is a Lot... In the Best Way! | You Made It Weird](https://www.youtube.com/watch?v=m1Hr4BqhVqw) — Pete Holmes, 2026-09-30; "he can throw it down at dinner"; still nervous around him, and expects to be for two or three more years. See [[projects/you-made-it-weird]].
+- [LIVE: Special Guest Robby Hoffman! | Morning Becomes Eclectic](https://www.youtube.com/watch?v=mk-UTm2zvNk) — KCRW, Novena Carmel, 2026-11-10; Mulaney as EP (not director) of the second special; his waived fee for the Dreams cover. See [[projects/morning-becomes-eclectic]].

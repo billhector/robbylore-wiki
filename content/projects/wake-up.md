@@ -18,6 +18,7 @@ source:
   - "[[raw/transcripts/2026-09-24 We Got Company Robby Hoffman]]"
   - "[[raw/transcripts/2026-10-11 Robby Hoffman Is a Lot In the Best Way You Made It Weird]]"
   - "[[raw/transcripts/2026-10-20 RIP Jordan Jensen - Episode 75 Robby Hoffman]]"
+  - "[[raw/transcripts/2026-12-05 LIVE Special Guest Robby Hoffman Morning Becomes Eclectic]]"
 compiled: 2026-09-24
 tags:
   - project
@@ -47,7 +48,16 @@ publish: true
 - **The pedophile joke, from the other side.** Pete Holmes singles it out as the special's boldest swing. Robby repeats her line about it: *"I wish I never learned about pedophiles… but I do now."*
 - **It's what made [[people/sebastian-maniscalco|Sebastian Maniscalco]] a fan** — he says he didn't know who she was before the special and, against his own five-minute rule for unproven comedians, watched the whole thing.
 - **The backlash inventory:** of everything in the special, the only group that organized against her was **the pit bull community** — the abortion-age-of-10 joke drew nothing (The Political Scene, Jul 2026). The pedophilia joke is the one she says she wishes she didn't have: *"I wish I never knew what it was, but alas, I do."*
+- **The audio album is up for Grammy consideration, and a second special is coming** ([[projects/morning-becomes-eclectic|KCRW]], Nov 2026). See [[#The album and the Grammy push]].
+- **The opening song is a cover because the original was unaffordable.** The Cranberries' *"Dreams"* is *"a Hoffman family favorite,"* but the estate could charge whatever it liked. A music-supervisor friend found a cover by a singer named Shana. Robby scraped the money together, and *"Mulaney was like, you don't even have to pay me, just give it to Shana."* This resolves the clearance ask she made on My Favorite Lyrics (Dec 2025). See [[bits/the-sevens]] for why O'Riordan matters to her.
 - Press tour included [[projects/call-her-daddy|Call Her Daddy]], [[projects/talk-easy|Talk Easy]], [[projects/long-winded|Long Winded]], [[projects/etalk|Etalk]], [[projects/blocks|Blocks]], [[projects/not-skinny-but-not-fat|Not Skinny But Not Fat]], and a Kimmel couch appearance the week of release.
+
+## The album and the Grammy push
+
+- **Wake Up was released as an audio album**, streaming plus the Secretly Canadian vinyl described above. Robby: *"Now it's audio and I'm getting Spotify listens."*
+- **A Grammy billboard.** By November 2026 a billboard was up seeking Grammy consideration for **Best Comedy Album** at the **69th Grammy Awards**. Robby: *"It's everything I've always wanted."* At the KCRW taping (Nov 10, 2026) she didn't yet know who she was *"potentially up against."* This was a campaign, not a nomination, and the wiki will record the nomination only if a source confirms it.
+- **The 1959 riff.** Host Novena Carmel told her the first Grammy for comedy went to the Chipmunks' Christmas song. Robby: *"The Chipmunks beat us?… If I'm up against some chipmunk or AI thing, I'm going to be pissed."* And on the number 69: *"Okay, it's looking up."*
+- **Her second Netflix special is in the works.** *"By the grace of God we're back, baby… I got my first big boy deal. I'm all on my own."* [[people/john-mulaney|Mulaney]] will executive-produce and be there if she needs him, *"but he sent me off, and now I'm doing my own thing."* No title or date given.
 
 ## Reception
 
@@ -82,3 +92,4 @@ publish: true
 - [We Got Company | Robby Hoffman](https://www.youtube.com/watch?v=rL_ZC_0ou8M) — Sebastian Maniscalco, 2026-09-24; *"Mulaney begged me to direct the special"*; the no-budget production and the stage designer; Maniscalco's own discovery of Robby through the special. See [[projects/we-got-company]].
 - [Robby Hoffman Is a Lot... In the Best Way! | You Made It Weird](https://www.youtube.com/watch?v=m1Hr4BqhVqw) — Pete Holmes, 2026-09-30; Steph's editing help; the pedophile joke revisited. See [[projects/you-made-it-weird]].
 - [RIP Jordan Jensen — Episode 75: Robby Hoffman](https://www.youtube.com/watch?v=qerMI3wHAl8) — Jordan Jensen, 2026-10-19; Secretly Canadian and the 500-copy pressing; Kimmel asking her back for the Brooklyn shows. See [[projects/rip-jordan-jensen]].
+- [LIVE: Special Guest Robby Hoffman! | Morning Becomes Eclectic](https://www.youtube.com/watch?v=mk-UTm2zvNk) — KCRW, Novena Carmel, 2026-11-10; the audio album, the Best Comedy Album billboard for the 69th Grammys, the second Netflix special with Mulaney as EP, and how the Dreams cover was paid for. See [[projects/morning-becomes-eclectic]].

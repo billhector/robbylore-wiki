@@ -8,6 +8,24 @@ publish: true
 
 Reverse-chronological record (newest first). Every compile, query, and lint pass logs here.
 
+## [2026-12-05] compile | KCRW Morning Becomes Eclectic + Talking Sh*t + Long Winded rerun
+
+**Sources (3):** *LIVE: Special Guest Robby Hoffman!* (KCRW Morning Becomes Eclectic, Novena Carmel, 2026-11-10); *Robby Hoffman Wants Fiona to Be Grateful* (Talking Sh\*t with Fiona Cauley, 2026-11-05); *rerun with Robby Hoffman* (Long Winded with Gabby Windey, posted 2026-12-05). At ingest the clips carried `source_url:` instead of `source:` and were renamed.
+
+**New pages (5):**
+- Projects: [[projects/morning-becomes-eclectic]], [[projects/talking-shit]]
+- Bits: [[bits/the-sevens]], [[bits/no-bad-seats]], [[bits/expert-level-disabled]]
+
+**Updated (10):** [[people/robby-hoffman]] (Grammy campaign, second special, three bits, sources), [[people/gabby-windey]], [[people/john-mulaney]] (EP not director on the second special; waived fee for the Dreams cover), [[projects/wake-up]] (new section: the album and the Grammy push), [[projects/hacks]], [[projects/long-winded]] (rerun section), [[bits/crispy-towels]] (the album version: pool towel, pillow rings), [[career/country-house]] (Fernando and the windows), [[themes/family]] (the mother's records). Plus the projects index (new "Radio + web series" section), the bits index (32 → 35) and the homepage.
+
+**Flagged, not resolved:**
+- *Grammy:* the billboard is a for-your-consideration campaign. Record a nomination only when a source confirms one.
+- *Cosby records:* six records + three CDs (Anniewood 2023) vs. "three Cosby albums" (KCRW 2026). Both kept in a callout on [[themes/family]].
+- *Rerun date:* the Long Winded episode was posted as a rerun; the original recording date isn't stated.
+- *Country house:* the windows story says only "up north." Filed under [[career/country-house]] as very likely the same property.
+
+**Speaker attribution (Long Winded rerun).** No speaker labels, and both hosts say on air that they talked over each other. Not attributed to Robby: the individual positions in the Lindsay Clancy discussion, a being-gay-is-a-choice argument, a writing-and-cigarettes exchange, and celebrity riffs (Dolly Parton, Johnny Carson, Joan Rivers, Rosie O'Donnell, Eileen Wuornos). A bedroom-toys segment was left out as private-life material. The windows story stays in because Fernando addresses Robby by name.
+
 ## [2026-10-20] compile | You Made It Weird + RIP Jordan Jensen Ep. 75
 
 **Sources (2):** *Robby Hoffman Is a Lot... In the Best Way!* (You Made It Weird, Pete Holmes, 2026-09-30) and *RIP Jordan Jensen — Episode 75* (Jordan Jensen, 2026-10-19). At ingest, two duplicate re-clips were deleted: a second copy of the You Made It Weird episode, and a second copy of the already-compiled Newsmakers raw. Both bodies were byte-identical to the existing files.

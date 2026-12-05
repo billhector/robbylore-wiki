@@ -36,6 +36,7 @@ Post-Orthodox material. The frame is operational rather than wounded — she kee
 
 - [[bits/package-deal|"It's a package deal"]] — her grandfather's line at the private-school interview.
 - [[bits/aids-popsicle|The AIDS Popsicle]] — childhood paranoia; her mother bought ten boxes so she could inspect each Rocket.
+- [[bits/the-sevens|The Sevens]] — seventh of ten, six older and three younger; Dolores O'Riordan as a fellow seven.
 
 ## Queerness, gender + the body
 
@@ -63,7 +64,9 @@ Post-Orthodox material. The frame is operational rather than wounded — she kee
 - [[bits/office-hours|Office Hours]] — not during the lecture; the rule she applies to hecklers too.
 - [[bits/megans-pick-a-spelling|Megans, Pick a Spelling]] — nobody comes out of the jury room without a decision.
 - [[bits/let-the-straights-march|Let the Straights March]] — why she doesn't watch other comics' stand-up.
+- [[bits/no-bad-seats|No Bad Seats]] — never berate the six who showed up; if only singles are left, come alone.
+- [[bits/expert-level-disabled|Expert-Level Disabled]] — wheelchair users get one free kill; the celiac community doesn't.
 
 ---
 
-**32 bits.** One retired bit — the Starbucks walk-home joke about her little sister — deliberately has no page; see [[projects/newsmakers]] and [[themes/family]]. Retired material isn't given a bit page in this vault.
+**35 bits.** One retired bit — the Starbucks walk-home joke about her little sister — deliberately has no page; see [[projects/newsmakers]] and [[themes/family]]. Retired material isn't given a bit page in this vault.

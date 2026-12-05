@@ -48,7 +48,7 @@ Named works: TV shows, podcasts, specials, films, web series, books, tours.
 - [[projects/dykevic|Robby Hoffman Consulting Group (formerly Dykevic)]] — Robby's 2020–21 advice show on Chris Gethard's Planet Scum Live.
 - [[projects/blocks|Blocks]] — Neal Brennan; most substantive top-surgery interview.
 - [[projects/talk-easy|Talk Easy with Sam Fragoso]] — first public Florida-Montreal escape telling.
-- [[projects/long-winded|Long Winded]] — Gabby Windey's podcast.
+- [[projects/long-winded|Long Winded]] — Gabby Windey's podcast; three Robby appearances, the third a rerun posted Dec 2026.
 - [[projects/anniewood|Anniewood Podcast]] — Annie Lederman; Robby's most-returned-to show (3 appearances, 2023–2025).
 - [[projects/call-her-daddy|Call Her Daddy]] — Alex Cooper; Wake Up press.
 - [[projects/not-skinny-but-not-fat|Not Skinny But Not Fat]] — Amanda Hirsch; Wake Up press.
@@ -61,3 +61,8 @@ Named works: TV shows, podcasts, specials, films, web series, books, tours.
 - [[projects/we-got-company|We Got Company]] — Sebastian Maniscalco, Sept 2026; craft, the pandemic van, the origin of her stage name.
 - [[projects/you-made-it-weird|You Made It Weird]] — Pete Holmes, Sept 2026; fear, process, the Fringe deadline, coming out at 17.
 - [[projects/rip-jordan-jensen|RIP Jordan Jensen]] — Jordan Jensen; two appearances (Ep. 60 Mar 2026, Ep. 75 Oct 2026); her mother, money, death.
+
+## Radio + web series
+
+- [[projects/morning-becomes-eclectic|Morning Becomes Eclectic (KCRW)]] — Novena Carmel, Nov 2026; the Wake Up album's Grammy push, the second Netflix special, her song picks.
+- [[projects/talking-shit|Talking Sh\*t with Fiona Cauley]] — YouTube "bathroom talk show," Nov 2026; parking, ADA stalls, the one-kill tier.

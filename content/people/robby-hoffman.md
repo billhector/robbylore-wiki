@@ -55,6 +55,9 @@ source:
   - "[[raw/transcripts/2026-09-24 We Got Company Robby Hoffman]]"
   - "[[raw/transcripts/2026-10-11 Robby Hoffman Is a Lot In the Best Way You Made It Weird]]"
   - "[[raw/transcripts/2026-10-20 RIP Jordan Jensen - Episode 75 Robby Hoffman]]"
+  - "[[raw/transcripts/2026-12-05 LIVE Special Guest Robby Hoffman Morning Becomes Eclectic]]"
+  - "[[raw/transcripts/2026-12-05 Robby Hoffman Wants Fiona to Be Grateful Talking Sht with Fiona Cauley]]"
+  - "[[raw/transcripts/2026-12-05 rerun with Robby Hoffman]]"
 compiled: 2026-09-24
 tags:
   - robby-hoffman
@@ -186,7 +189,8 @@ See [[career/index|Career index]] for the timeline. Highlights:
 - **2019 Daytime Emmy** as a writer on [[projects/odd-squad|Odd Squad]] (Guardian, May 2026).
 - **2025 Primetime Emmy nomination** — Outstanding Guest Actress in a Comedy Series, for [[projects/hacks|Hacks]] (Randi). Did not win.
 - **2026 Juno Award nomination** — Comedy Album of the Year, for *[[projects/i-m-nervous|I'm Nervous]]* (CBC Music, Jan 27 2026).
-- **Stand-up:** [[projects/wake-up|Wake Up]] (Netflix, Dec 14 2025, dir. [[people/john-mulaney|John Mulaney]]); current sold-out tour (added 10 dates after Wake Up).
+- **Grammy campaign (Nov 2026)** — a billboard sought consideration for the [[projects/wake-up|Wake Up]] audio album in Best Comedy Album at the 69th Grammys. A for-your-consideration push, not a nomination. See [[projects/morning-becomes-eclectic]].
+- **Stand-up:** [[projects/wake-up|Wake Up]] (Netflix, Dec 14 2025, dir. [[people/john-mulaney|John Mulaney]]); current sold-out tour (added 10 dates after Wake Up). **Second Netflix special** in the works as of Nov 2026, her *"first big boy deal,"* with Mulaney as executive producer rather than director; no title or date yet ([[projects/morning-becomes-eclectic|KCRW]]).
 - **Podcast:** [[projects/too-far|Too Far]] with [[people/rachel-kaly|Rachel Kaly]] (Patreon). **Previously hosted [[projects/dykevic|Robby Hoffman Consulting Group]]** (formerly *Dykevic*), a weekly call-in advice show on Chris Gethard's *Planet Scum Live* (2020–2021).
 - **TV (in development):** [[projects/rivkah|*Rivkah*]] — autobiographical series at Showtime; [[projects/unentitled|*Unentitled*]] — first sold show, HBO.
 - **Film/TV (current):** [[projects/the-rooster|*The Rooster*]] with [[people/steve-carell|Steve Carell]], created by [[people/bill-lawrence|Bill Lawrence]] + [[people/matt-tarses|Matt Tarses]]. Robby plays **Mo**, roommate to [[people/lauren-tsai|Lauren Tsai]]'s Sunny. Originally one day on set; expanded to multiple episodes.
@@ -222,6 +226,9 @@ See [[career/index|Career index]] for the timeline. Highlights:
 - [[bits/let-the-straights-march|Let the straights march]] — why she doesn't watch other comics' stand-up.
 - [[bits/cant-afford-to-be-gay|Can't afford to be gay]] — at 17, *"I might be the boy one."*
 - [[bits/born-jewish-and-poor|Born Jewish and poor]] — *"How did my mother fumble that?"*
+- [[bits/the-sevens|The sevens]] — seventh of ten; *"what are sevens like?"*
+- [[bits/no-bad-seats|No bad seats]] — never berate a small crowd; they're the ones who came.
+- [[bits/expert-level-disabled|Expert-level disabled]] — wheelchair users get one free kill; celiacs don't.
 
 ## Possessions she names
 
@@ -303,3 +310,6 @@ See [[career/index|Career index]] for the timeline. Highlights:
 - [We Got Company | Robby Hoffman](https://www.youtube.com/watch?v=rL_ZC_0ou8M) — [[people/sebastian-maniscalco|Sebastian Maniscalco]], 2026-09-24; **stage-name origin ([[people/uncle-rob|Uncle Rob]], Vermont)**; [[career/pandemic-van-tour|the \$1,500 pandemic van]]; *"Mulaney begged me to direct the special"*; [[projects/i-m-nervous|I'm Nervous]] commission terms (CAD \$25k, six weeks, first-ever hour); the anti-clipping stance and "I'm huge on TikTok, I don't have TikTok"; [[projects/odd-squad|Odd Squad]] as film school; the fine-arts-school refusal; [[people/yehudis-hoffman|Yehudis]] as her assistant; glasses prescription; date-in-your-class; no-alarm-clock luxury. See [[projects/we-got-company]].
 - [Robby Hoffman Is a Lot... In the Best Way! | You Made It Weird](https://www.youtube.com/watch?v=m1Hr4BqhVqw) — Pete Holmes, 2026-09-30; fear vs. freedom and the treadmill; "less embarrassing than working for someone else"; never watched as a kid; Steph and the Fringe deadline; the loft set retold; "what if I grow up and I'm still gay?"; the Gabby meeting retold; Mulaney at dinner; the Duo-Tang joke; new bits ([[bits/office-hours|office hours]], [[bits/megans-pick-a-spelling|Megans]], [[bits/let-the-straights-march|let the straights march]], [[bits/cant-afford-to-be-gay|can't afford to be gay]]); the meaning of life. See [[projects/you-made-it-weird]].
 - [RIP Jordan Jensen — Episode 75: Robby Hoffman](https://www.youtube.com/watch?v=qerMI3wHAl8) — Jordan Jensen, 2026-10-19; top surgery and binders; LA vs. New York; the narcissism argument; six siblings and [[people/pete-davidson|Pete Davidson]] meeting Schmuly; the mother's weight and fear of underfed kids; "comfortable in problems"; [[bits/born-jewish-and-poor|born Jewish and poor]]; death and *Surviving Death*; the 500-copy Secretly Canadian record; Beacon Theatre and international tour. See [[projects/rip-jordan-jensen]].
+- [Robby Hoffman Wants Fiona to Be Grateful | Talking Sh\*t with Fiona Cauley](https://www.youtube.com/watch?v=ixPB6NanKSY) — Fiona Cauley, 2026-11-05; parking, ADA stalls and the one-kill tier ([[bits/expert-level-disabled]]); staring from the steps as a kid. See [[projects/talking-shit]].
+- [LIVE: Special Guest Robby Hoffman! | Morning Becomes Eclectic](https://www.youtube.com/watch?v=mk-UTm2zvNk) — KCRW, Novena Carmel, 2026-11-10; the Grammy billboard; the second Netflix special; "I popped off IRL"; the Dreams cover; the Randi audition; her mother's records; her song picks. See [[projects/morning-becomes-eclectic]].
+- [rerun with Robby Hoffman](https://www.youtube.com/watch?v=LAlPuPXdnHQ) — Long Winded with Gabby Windey, posted 2026-12-05 (a rerun; original recording date not stated); Fernando and the \$1,000 windows; quitting smoking with Gabby. Most lines left unattributed (no speaker labels). See [[projects/long-winded]].

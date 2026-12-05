@@ -22,6 +22,11 @@ This is a fan site. Not affiliated with, endorsed by, or representative of Robby
 
 ## Recently added
 
+**2026-12-05 — 3-transcript compile (KCRW Morning Becomes Eclectic + Talking Sh\*t + Long Winded rerun):**
+- New pages: [[projects/morning-becomes-eclectic|Morning Becomes Eclectic (KCRW)]], [[projects/talking-shit|Talking Sh\*t with Fiona Cauley]]; three new bits: [[bits/the-sevens|the sevens]], [[bits/no-bad-seats|no bad seats]] and [[bits/expert-level-disabled|expert-level disabled]].
+- New facts: a Grammy billboard for the [[projects/wake-up|Wake Up]] album (a campaign, not a nomination); a **second Netflix special** in the works, with [[people/john-mulaney|Mulaney]] as executive producer; why the Wake Up opening song is a *"Dreams"* cover, and Mulaney waiving his fee to pay for it; Fernando and the \$1,000 windows at [[career/country-house|the country house]]; Robby and [[people/gabby-windey|Gabby]] quitting smoking.
+- The [[projects/long-winded|Long Winded]] rerun has no speaker labels, so most of its discussion is left unattributed rather than guessed.
+
 **2026-10-20 — 2-transcript compile (You Made It Weird + RIP Jordan Jensen Ep. 75):**
 - New pages: [[projects/you-made-it-weird|You Made It Weird]] and [[projects/rip-jordan-jensen|RIP Jordan Jensen]] (both episodes on one page); [[themes/death-and-afterlife|Death and the Afterlife]] as a new theme; [[people/pete-davidson|Pete Davidson]]; five new bits: [[bits/office-hours|office hours]], [[bits/megans-pick-a-spelling|Megans, pick a spelling]], [[bits/let-the-straights-march|let the straights march]], [[bits/cant-afford-to-be-gay|can't afford to be gay]] and [[bits/born-jewish-and-poor|born Jewish and poor]].
 - **Two contradictions flagged, not resolved:** whether the free laptop came from McGill or KPMG, and whether her six-month stand-up deadline started when she quit KPMG or was Steph's Fringe deadline at the very beginning. See [[career/accounting-to-standup]]. The first-open-mic host also differs between tellings ([[career/first-open-mic]]).

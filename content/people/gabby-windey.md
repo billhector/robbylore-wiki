@@ -20,6 +20,8 @@ source:
   - "[[raw/transcripts/2026-06-27 Robby Hoffman Growing Up Poor Never Leaves You The Interview]]"
   - "[[raw/transcripts/2026-10-11 Robby Hoffman Is a Lot In the Best Way You Made It Weird]]"
   - "[[raw/transcripts/2026-10-20 RIP Jordan Jensen - Episode 75 Robby Hoffman]]"
+  - "[[raw/transcripts/2026-12-05 LIVE Special Guest Robby Hoffman Morning Becomes Eclectic]]"
+  - "[[raw/transcripts/2026-12-05 rerun with Robby Hoffman]]"
 compiled: 2026-05-30
 tags:
   - person
@@ -82,6 +84,8 @@ Television personality and ICU nurse; wife of [[people/robby-hoffman|Robby Hoffm
 - **Outfit/hair churn:** Robby on Gabby in Bustle Oct 2023 — *"She changes her hair all the time, you know; she buys different dresses all the time because she took a picture in it."* Robby's response: *"So what? I took a picture in this shirt! I got a million pictures in the same shirt."*
 - **Hates how Robby answers the phone** (You Made It Weird): Robby skips hellos and goodbyes — *"uh-huh, what is it?"* — a habit from her mother's *"no news is good news."*
 - **Loves New York** (RIP Jordan Jensen Ep. 75, Oct 2026). The couple are thinking about buying a New York apartment rather than renting forever in LA. Gabby crafts at home. She was going on a lesbian camping trip with Robby but bringing her own car *"in case she has to leave early."* Robby on the thought of Gabby dying: *"I'm horrified."*
+- **They quit smoking together** ([[projects/long-winded|Long Winded]] rerun, posted Dec 2026). They'd been smoking *"socially slash more than socially,"* and Gabby worries she can't write her book without cigarettes. Robby: *"She can and she will."* Gabby closes the episode: *"our favorite guest of the pod ever and my wife."*
+- **Teases Robby's music taste** — per Robby on [[projects/morning-becomes-eclectic|KCRW]] (Nov 2026), her wife says she's stuck between 2002 and 2004. Robby: *"I stand 10 toes down on Linkin Park still."*
 - **Gabby's Judaism interest** predates the engagement — Robby in Bustle Oct 2023: *"Gabby's obsessed with Jews. And I have to train her…"*
 
 ## Home
@@ -113,3 +117,5 @@ The LA rental — **Spanish-style, three-bedroom, one-bathroom, $5,000/month**, 
 - [We Got Company | Robby Hoffman](https://www.youtube.com/watch?v=rL_ZC_0ou8M) — Sebastian Maniscalco, 2026-09-24; **Prada shoes as a Christmas gift** from Gabby, something Robby had wanted since childhood — her second Christmas, and *"I'm loving Christmas. I've done three now"*; first class only when flying with Gabby (*"we get to watch the same movie and press play at the same time"*); a possible UK trip together. See [[projects/we-got-company]].
 - [Robby Hoffman Is a Lot... In the Best Way! | You Made It Weird](https://www.youtube.com/watch?v=m1Hr4BqhVqw) — Pete Holmes, 2026-09-30; the Uber-queue meeting retold; why "do you come from money?" and the "say no more" reply to "military"; "two Michael Jordans"; the phone-answering habit. See [[projects/you-made-it-weird]].
 - [RIP Jordan Jensen — Episode 75: Robby Hoffman](https://www.youtube.com/watch?v=qerMI3wHAl8) — Jordan Jensen, 2026-10-19; Gabby loves New York; the possible New York apartment; crafting; the camping trip in her own car. See [[projects/rip-jordan-jensen]].
+- [LIVE: Special Guest Robby Hoffman! | Morning Becomes Eclectic](https://www.youtube.com/watch?v=mk-UTm2zvNk) — KCRW, Novena Carmel, 2026-11-10; Gabby's line that Robby is stuck between 2002 and 2004. See [[projects/morning-becomes-eclectic]].
+- [rerun with Robby Hoffman](https://www.youtube.com/watch?v=LAlPuPXdnHQ) — Long Winded with Gabby Windey, posted 2026-12-05 (a rerun; original recording date not stated); Robby's third Long Winded appearance; quitting smoking together; "our favorite guest of the pod ever and my wife." See [[projects/long-winded]].

@@ -24,6 +24,7 @@ source:
   - "[[raw/transcripts/2026-09-24 Robby Hoffman isn't filtering her comedy no matter who gets mad Newsmakers]]"
   - "[[raw/transcripts/2026-10-11 Robby Hoffman Is a Lot In the Best Way You Made It Weird]]"
   - "[[raw/transcripts/2026-10-20 RIP Jordan Jensen - Episode 75 Robby Hoffman]]"
+  - "[[raw/transcripts/2026-12-05 LIVE Special Guest Robby Hoffman Morning Becomes Eclectic]]"
 compiled: 2026-09-24
 tags:
   - theme
@@ -61,7 +62,10 @@ publish: true
 - **On being material** (We Got Company, Sep 2026): *"you never tell them I tried, you never tell them I did the best I could."* Robby: *"Ma, that's not the joke."* Then, for the record: *"that's the best she could. I wouldn't tell anyone that. It wasn't great."* She is also *"extremely proud"* and lets Robby use whatever she needs.
 - **Her weight, and the kids'** (RIP Jordan Jensen Ep. 75, Oct 2026). She was *"extremely overweight"* when the kids were small; they were sometimes teased about it, and Robby remembers shop staff ignoring her. She later lost about **80 pounds** through Weight Watchers and swimming. Poverty made her afraid the kids would look underfed: whole milk and full-fat cheese, and nobody went to school hungry. She took the checkup verdict on Menachem as a personal slight (see [Growing up](#growing-up)).
 - **"Not everybody has to like you."** A line Robby says her mother repeated *"over and over"* (RIP Jordan Jensen Ep. 75). Robby still uses it on herself.
-- **Comedy records.** A pack-rat *"OG library lady"* (Robby's phrase) with a big music collection, she has mailed Robby comedy records for years — the Cosby albums were one batch. That's part of why Robby agreed to put out a vinyl record of her own; one of her five copies is going to her mother. See [[projects/wake-up]].
+- **Comedy records.** A pack-rat *"OG library lady"* (Robby's phrase) with a big music collection, she has mailed Robby comedy records for years — the Cosby albums were one batch. That's part of why Robby agreed to put out a vinyl record of her own; one of her five copies is going to her mother. See [[projects/wake-up]]. On [[projects/morning-becomes-eclectic|KCRW]] (Nov 2026) Robby put the count at **about 40 records, all stand-up**, including early Carlin *"before he was political, in a suit,"* and said her mother *"has hundreds of records"* and is *"Amish without being Amish."*
+
+> [!note] Cosby count
+> On Anniewood (Mar 2023) it was six Cosby records and three CDs; on KCRW (Nov 2026) it's *"three Cosby albums."* Likely the same shipment told loosely; both versions are kept.
 
 ### Father
 
@@ -169,3 +173,4 @@ No. Robby has said on record that she isn't having children: *"I'm not having ki
 - [Robby Hoffman isn't filtering her comedy — no matter who gets mad | Newsmakers](https://www.youtube.com/watch?v=4Xm4GhA9eSs) — NPR, Juana Summers, 2026-09-03; the mother's 12-year degree retold with a sibling's *"definition of putting one foot in front of the other"* summation; the mother's not-emotionally-available-but-present register; the **little sister's late Starbucks walk home**. See [[projects/newsmakers]].
 - [Robby Hoffman Is a Lot... In the Best Way! | You Made It Weird](https://www.youtube.com/watch?v=m1Hr4BqhVqw) — Pete Holmes, 2026-09-30; the parent-teacher summons in full; being watched and the Comedy Cellar owner; ten people talking at once; the self-as-dependent advice at 18. See [[projects/you-made-it-weird]].
 - [RIP Jordan Jensen — Episode 75: Robby Hoffman](https://www.youtube.com/watch?v=qerMI3wHAl8) — Jordan Jensen, 2026-10-19; the mother's 80-pound weight loss and fear of underfed kids; "not everybody has to like you"; the comedy records; six siblings in contact; the friend's pantry and the swapped lunches; "all I had was me." See [[projects/rip-jordan-jensen]].
+- [LIVE: Special Guest Robby Hoffman! | Morning Becomes Eclectic](https://www.youtube.com/watch?v=mk-UTm2zvNk) — KCRW, Novena Carmel, 2026-11-10; the mother's hundreds of records and the ~40 stand-up records she's sent Robby; the Cosby albums retold. See [[projects/morning-becomes-eclectic]].
